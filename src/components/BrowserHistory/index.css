@@ -1,0 +1,50 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  margin-left: 5px;
+}
+
+.history-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.domain-logo {
+  width: 20px;
+  height: 20px;
+}
+
+.delete-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.no-history-message {
+  margin-top: 20px;
+  color: #888;
+}
